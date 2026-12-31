@@ -1,0 +1,20 @@
+{
+ "manifest": {
+  "app_id": "ProCraft-Store-Manager",
+  "channel": "stable",
+  "kind": "store-upgrade",
+  "version": "1.0.31",
+  "min_version": "1.0.0",
+  "sequence": 2,
+  "published": true,
+  "issued_at": "2026-12-31T14:51:06Z",
+  "expires_at": "2027-01-30T14:51:06Z",
+  "artifact": {
+   "url": "https://github.com/Vasilis-Kor/procraft-updates/releases/download/v1.0.31/ProCraft-Store-Upgrade-1.0.31-PROD-20261231-7b13e86.exe",
+   "name": "ProCraft-Store-Upgrade-1.0.31-PROD-20261231-7b13e86.exe",
+   "size": 67393880,
+   "sha256": "d7d98cf22ddadd968679900a42dc707a8c1546ca1bf094f8e076d79c92154f61"
+  }
+ },
+ "signature": "8GIOAi0ICsxK+5o8FyQjXeV2eDus1rQkzvToGLtqhL4+Edrv2plhayJxyaaMiNSrHZ1XVR/lo6MJNxYzQNgFAQ=="
+}
